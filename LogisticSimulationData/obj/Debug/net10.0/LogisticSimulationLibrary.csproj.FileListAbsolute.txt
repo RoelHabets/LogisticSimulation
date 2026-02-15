@@ -1,0 +1,14 @@
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\bin\Debug\net10.0\LogisticSimulationLibrary.deps.json
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\bin\Debug\net10.0\LogisticSimulationLibrary.runtimeconfig.json
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\bin\Debug\net10.0\LogisticSimulationLibrary.dll
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\bin\Debug\net10.0\LogisticSimulationLibrary.pdb
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\LogisticSimulationLibrary.csproj.AssemblyReference.cache
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\LogisticSimulationLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\LogisticSimulationLibrary.AssemblyInfoInputs.cache
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\LogisticSimulationLibrary.AssemblyInfo.cs
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\LogisticSimulationLibrary.csproj.CoreCompileInputs.cache
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\LogisticSimulationLibrary.dll
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\refint\LogisticSimulationLibrary.dll
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\LogisticSimulationLibrary.pdb
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\LogisticSimulationLibrary.genruntimeconfig.cache
+C:\Users\rcmha\RiderProjects\LogisticSimulation\LogisticSimulationLibrary\obj\Debug\net10.0\ref\LogisticSimulationLibrary.dll

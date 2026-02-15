@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticSimulationAPI", "LogisticSimulationAPI\LogisticSimulationAPI.csproj", "{4FB14070-D055-46AD-BA10-53B7AEF69ADB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticSimulationData", "LogisticSimulationData\LogisticSimulationData.csproj", "{B9A8F5E6-3327-47AF-908A-E02E7294048E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticSimulationBusiness", "LogisticSimulationBusiness\LogisticSimulationBusiness.csproj", "{586E271B-1137-4106-AAAE-14C739522C06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4FB14070-D055-46AD-BA10-53B7AEF69ADB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FB14070-D055-46AD-BA10-53B7AEF69ADB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FB14070-D055-46AD-BA10-53B7AEF69ADB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FB14070-D055-46AD-BA10-53B7AEF69ADB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9A8F5E6-3327-47AF-908A-E02E7294048E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9A8F5E6-3327-47AF-908A-E02E7294048E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9A8F5E6-3327-47AF-908A-E02E7294048E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9A8F5E6-3327-47AF-908A-E02E7294048E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{586E271B-1137-4106-AAAE-14C739522C06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{586E271B-1137-4106-AAAE-14C739522C06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{586E271B-1137-4106-AAAE-14C739522C06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{586E271B-1137-4106-AAAE-14C739522C06}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
